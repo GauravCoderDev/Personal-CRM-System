@@ -1,0 +1,28 @@
+# Dependency directories
+node_modules/
+
+# Production build output
+dist/
+dist-ssr/
+*.local
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Local runtime data & database file
+server/data.json
+logs/
+*.log
+
+# Environment files
+.env
+.env.production
+.env.development
+.env.local
